@@ -7,7 +7,8 @@ Emmtsy, an Etsy clone is a place where users can buy and search for unique and v
 * Users can use a demo account for testing
 * Users cannot use certain features without logging in (checkout, comment/review)
 ### 3. Product Listings (2 days)
-* Users can view available products
+* Users can view a list products
+* Users can view details about each product
 * Users can navigate a product's page to see details about the product
 ### 4. Shopping Cart (2 days)
 * Users can add items to the shopping cart
