@@ -70,7 +70,7 @@
           modal: true
         },
         errors: {
-            login: ["Incorrect email and/or password! Please try again."],
+            login: ["Incorrect username or password. Please try again."],
             cart_items: ["Your cart is currently empty!"],
         },
         session: { currentUserId: 14 }
