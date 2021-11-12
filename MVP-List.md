@@ -16,6 +16,7 @@ Emmtsy, an Etsy clone is a place where users can buy and search for unique and v
 * A login / signup modal will pop up if a user checks out without signing in
 ### 5. Search (2 days)
 * Users can search for products based on the product name
+* Users can find items in their corresponding categories
 ### 6. Comments / Reviews (1 day)
 * Users can leave a review at the bottom of the product page
 * Only logged in users can review items
