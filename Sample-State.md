@@ -72,7 +72,7 @@
         },
         errors: {
             login: ["Incorrect email and/or password! Please try again."],
-            cart_items: ["There are currently no items in the cart!"],
+            cart_items: ["Your cart is currently empty!"],
         },
         session: { currentUserId: 14 }
     }
