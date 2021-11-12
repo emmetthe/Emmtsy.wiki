@@ -67,8 +67,7 @@
             },
         },
         ui: {
-          loading: true/false,
-          modal: true/false,
+          modal: true
         },
         errors: {
             login: ["Incorrect email and/or password! Please try again."],
