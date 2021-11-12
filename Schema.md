@@ -47,7 +47,7 @@
 |---|---|---|
 | `id`  | integer  |  not null |
 | `reviewer_id`  | integer |  not null, unique, indexed |
-|  `review` |string   |not null   |
+|  `description` |string   |not null   |
 | `product_id`  |integer | not null, unique, indexed  |
 | `rating`  | integer  |  not null |
 |  `created_at` | datetime  | not null  |
