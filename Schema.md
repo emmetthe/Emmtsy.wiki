@@ -20,13 +20,13 @@
 | `id`  | integer  |  not null |
 |  `description`| string  | not null |
 |  `seller_id` | integer  |  not null, unique, indexed |
-| `category_id`  | integer  | not null, unique, indexed  |
+| `category_name`  | string  | not null, indexed  |
 |  `product_name` | string  |not null, indexed|
 | `price`  | integer  | not null |
 |  `created_at` | datetime  | not null  |
 |  `updated_at` |  datetime | not null  |
 * index on: `seller_id`, unique: true
-* index on: `category_id`, unique: true
+* index on: `category_name`
 * index on: `product_name`
 
 ## `Cart_item`
@@ -54,13 +54,3 @@
 |  `updated_at` |  datetime | not null  |
 * index on: `product_id`, unique: true
 * index on: `reviewer_id`, unique: true
-
-## `Category`
-| column name  | data type  | details  |
-|---|---|---|
-| `id`  | integer  |  not null |
-|  `category_name` |string   |not null   |
-|  `created_at` | datetime  | not null  |
-|  `updated_at` |  datetime | not null  |
-
-* index on: `category_name`
