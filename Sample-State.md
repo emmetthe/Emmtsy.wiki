@@ -8,16 +8,6 @@
               email: "bob123@gmail.com", 
             },
         },
-        category: {
-            3: {
-              id: 3,
-              category_name: "Accessories",
-            },
-            10: {
-              id: 10,
-              category_name: "Clothing",
-            },
-        },
         product: {
             1: {
               id: 1,
@@ -25,7 +15,8 @@
               product_name: "chair",
               seller_id: 1,
               category_id: 3,
-              price: 15.00
+              price: 15.00,
+              category_name: "furniture"
             },
             30: {
               id: 16,
@@ -34,6 +25,7 @@
               seller_id: 18,
               category_id: 3,
               price: 5.00
+              category_name: "computer"
             },
         },
         cart_item: {
