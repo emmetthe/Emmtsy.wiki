@@ -25,7 +25,7 @@
               seller_id: 18,
               category_id: 3,
               price: 5.00
-              category_name: "computer"
+              category_name: "Jewelry & Accessories"
             },
         },
         cart_item: {
