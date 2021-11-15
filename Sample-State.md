@@ -11,8 +11,8 @@
         product: {
             1: {
               id: 1,
-              description: "very nice",
-              product_name: "chair",
+              description: "a very nice chair made out of oak",
+              product_name: "handmade wooden chair",
               seller_id: 1,
               category_id: 3,
               price: 15.00,
@@ -20,8 +20,8 @@
             },
             30: {
               id: 16,
-              description: "very small mouse",
-              product_name: "mouse",
+              description: "an 18in silver plated necklace with the name of your choice",
+              product_name: "custom name necklace",
               seller_id: 18,
               category_id: 3,
               price: 5.00
