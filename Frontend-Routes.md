@@ -1,0 +1,18 @@
+* /
+  * home
+* /login
+  * SessionForm
+* /signup
+  * SessionForm
+* /category/:categoryName
+  * ProductShow
+* ProductIndex
+* /products/:productId
+  * ProductIndexItem
+  * ReviewIndex
+  * ReviewForm
+* /search
+  * SearchResult
+    * ProductIndexItem 
+* /cart
+  * CartItems
