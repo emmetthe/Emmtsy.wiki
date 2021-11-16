@@ -1,17 +1,17 @@
-* /
-  * home
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /category/:categoryName
-  * ProductShow
-* /products/:productId
-  * ProductIndexItem
-  * ReviewIndex
-  * ReviewForm
-* /search
-  * SearchResult
-    * ProductIndexItem 
-* /cart
-  * CartItems
+* `/`
+  * `home`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/category/:categoryName`
+  * `ProductShow`
+* `/products/:productId`
+  * `ProductIndexItem`
+  * `ReviewIndex`
+  * `ReviewForm`
+* `/search`
+  * `SearchResult`
+    * `ProductIndexItem`
+* `/cart`
+  * `CartItems`
