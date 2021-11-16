@@ -13,7 +13,7 @@
 
 ### `product`
 * `GET /api/products` - display of all products
-* `GET /api/products/{search_input}` - products that match what was searched
+* `GET /api/products/query` - products that match what was searched
 * `GET /api/products/:id` - returns the product details of the product with that ID
 
 ### `cart`
