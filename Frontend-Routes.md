@@ -6,7 +6,6 @@
   * SessionForm
 * /category/:categoryName
   * ProductShow
-* ProductIndex
 * /products/:productId
   * ProductIndexItem
   * ReviewIndex
