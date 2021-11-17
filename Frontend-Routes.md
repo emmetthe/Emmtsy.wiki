@@ -5,13 +5,19 @@
 * `/signup`
   * `SessionForm`
 * `/category/:categoryName`
-  * `ProductShow`
+  * `ProductIndex`
+     * `ProductIndexItem`
+       * `ProductShow`
+* `/products`
+  * `ProductsIndex`
+    * `ProductIndexItem`
 * `/products/:productId`
-  * `ProductIndexItem`
+  * `ProductShow`
   * `ReviewIndex`
   * `ReviewForm`
-* `/search`
-  * `SearchResult`
+* `/search/:query`
+  * `ProductIndex`
     * `ProductIndexItem`
 * `/cart`
-  * `CartItems`
+  * `CartIndex`
+     * `CartIndexItem`
