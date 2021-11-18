@@ -1,5 +1,5 @@
 # MVP List
-Emmtsy, an Etsy clone is a place where users can buy and search for unique and vintage items
+Emmtsy, an Etsy clone is a place where users can buy and search for unique and handmade items
 
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. Create signup, login, logout(2 days)
