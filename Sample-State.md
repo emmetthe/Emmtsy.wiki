@@ -63,7 +63,7 @@
           modal: true/false
         },
         errors: {
-            login: ["Incorrect username or password. Please try again."],
+            session: ["Incorrect username or password. Please try again."],
             cart_items: ["Your cart is currently empty!"],
         },
         session: { currentUserId: 14 }
